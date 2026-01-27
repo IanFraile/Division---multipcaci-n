@@ -11,7 +11,16 @@
 <script>
 function operaciones() {
     let num1 = Number(prompt("Introduce el primer número"));
+    if (isNaN(num1)){
+        alert ("Por favor, pon un número válido.");
+        return;
+    }
     let num2 = Number(prompt("Introduce el segundo número"));
+    if (isNaN(num2)){
+        alert ("Por favor, pon un número válido.");
+        return;
+    }
+    
 
     let producto = num1 * num2;
     let division = num1 / num2;
